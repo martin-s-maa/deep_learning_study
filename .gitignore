@@ -1,0 +1,14 @@
+# 忽略 Python 缓存和环境
+__pycache__/
+.venv/
+
+# 忽略数据集 (数据文件太大，不能传 GitHub)
+data/
+
+# 忽略模型权重文件 (动辄几百MB，传不上去的)
+*.pth
+*.pt
+models/
+
+# 忽略 Jupyter 的检查点
+.ipynb_checkpoints/
